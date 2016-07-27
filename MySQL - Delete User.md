@@ -1,0 +1,2 @@
+DROP USER IF EXISTS 'cnawordpress'@'%';
+FLUSH PRIVILEGES;

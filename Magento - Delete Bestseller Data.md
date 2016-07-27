@@ -1,0 +1,8 @@
+SET FOREIGN_KEY_CHECKS=0;
+TRUNCATE TABLE sales_bestsellers_aggregated_daily;
+TRUNCATE TABLE sales_bestsellers_aggregated_monthly;
+TRUNCATE TABLE sales_bestsellers_aggregated_yearly;
+ALTER TABLE sales_bestsellers_aggregated_daily AUTO_INCREMENT=1;
+ALTER TABLE sales_bestsellers_aggregated_monthly AUTO_INCREMENT=1;
+ALTER TABLE sales_bestsellers_aggregated_yearly AUTO_INCREMENT=1;
+SET FOREIGN_KEY_CHECKS=1;
