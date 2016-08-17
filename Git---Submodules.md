@@ -19,7 +19,9 @@ Removing a Submodule
 ===
 
 ```bash
-SUBMODULE_FOLDER="wp-content/plugins/tf-iframe-widget"
+ROOT="./"
+SUBMODULE_GIT_URL="";
+SUBMODULE_FOLDER="";
 
 git submodule deinit $SUBMODULE_FOLDER;
 git rm $SUBMODULE_FOLDER;
