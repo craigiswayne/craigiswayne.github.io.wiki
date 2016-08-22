@@ -9,6 +9,7 @@ cd $ROOT;
 git init;
 git submodule init;
 git submodule add $SUBMODULE_GIT_URL $SUBMODULE_FOLDER;
+git submodule update --init --recursive
 ```
 
 see here:
