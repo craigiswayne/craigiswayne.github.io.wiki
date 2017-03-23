@@ -1,1 +1,0 @@
-SELECT User FROM mysql.user;
