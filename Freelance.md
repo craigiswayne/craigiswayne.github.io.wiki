@@ -15,5 +15,6 @@ Offerings
 1. Site Performance
 1. Lighthouse score
 1. PWA prep
+1. WordPress Plugin Audit
 1. AMP prep
 1. SEO Performance
