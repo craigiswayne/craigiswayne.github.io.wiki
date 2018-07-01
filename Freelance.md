@@ -1,20 +1,11 @@
-Offerings
-1. TravisCI Integrations
-1. SSL
-1. Secure Site
-1. PHP Code follows industry standards
-1. PHP Code is tested
-1. Quick Deployments via git, composer
-1. Issue tracking
-1. Minimal Plugins for site performance
-1. Theme setup docs
-1. Support
-1. SLA 99%
-1. Cheap
-1. Javascript follows WordPress standards
-1. Site Performance
-1. Lighthouse score
-1. PWA prep
-1. WordPress Plugin Audit
-1. AMP prep
-1. SEO Performance
+# Packages / Features
+see here: https://docs.google.com/spreadsheets/d/1SEu-_gLF-Q9xFnuS9cQiJEZvkV2-BTW3yxgyCZbDlxw/edit#gid=0
+
+# Steps to working on a freelance wordpress site
+1. get all requirements
+1. get db dump
+1. get wp-content / uploads on local machine
+1. backup site onto github
+1. replicate the site locally
+1. composer the site
+1. push to github
