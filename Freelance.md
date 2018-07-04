@@ -9,7 +9,7 @@ see here: https://docs.google.com/spreadsheets/d/1SEu-_gLF-Q9xFnuS9cQiJEZvkV2-BT
 1. replicate the site locally
 ## composer the site
 ```
-composer init --name="craigiswayne/artistslibrary.org" --description="Website for artistslibrary.org" --author="Craig Wayne <craigiswayne@gmail.com>" --type="project" --homepage="artistslibrary.org" --stability="dev"
+composer init --name="craigiswayne/artistslibrary.org" --description="Website for artistslibrary.org" --author="Craig Wayne <craigiswayne@gmail.com>" --type="project" --homepage="https://www.artistslibrary.org" --stability="dev"
 ```
 ### update the composer.json
 ```
