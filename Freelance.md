@@ -7,5 +7,9 @@ see here: https://docs.google.com/spreadsheets/d/1SEu-_gLF-Q9xFnuS9cQiJEZvkV2-BT
 1. get wp-content / uploads on local machine
 1. backup site onto github
 1. replicate the site locally
-1. composer the site
+## composer the site
+```
+composer init --name="craigiswayne/artistslibrary.org" --description="Website for artistslibrary.org" --author="Craig Wayne <craigiswayne@gmail.com>" --type="project" --homepage="artistslibrary.org" --stability="dev"
+```
+
 1. push to github
