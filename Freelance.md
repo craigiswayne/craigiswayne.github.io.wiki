@@ -6,7 +6,18 @@ see here: https://docs.google.com/spreadsheets/d/1SEu-_gLF-Q9xFnuS9cQiJEZvkV2-BT
 1. get db dump
 1. get wp-content / uploads on local machine
 1. backup site onto github
-1. replicate the site locally
+1. replicate the site locally (if making modifications or...)
+
+## Building a site with a new Theme
+```
+wp scaffold child-theme child-theme-slug --parent_theme=moon-boy --theme_name="Child Theme Name" --activate
+```
+1. Make all the necessary changes for the deliverable
+1. Once done, try and absorb all these changes into the parent theme by way of customizer options or page templates, sass changes etc etc
+
+---
+
+
 ## composer the site
 ```
 composer init --name="craigiswayne/artistslibrary.org" --description="Website for artistslibrary.org" --author="Craig Wayne <craigiswayne@gmail.com>" --type="project" --homepage="https://www.artistslibrary.org" --stability="dev"
