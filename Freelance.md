@@ -9,6 +9,12 @@ see here: https://docs.google.com/spreadsheets/d/1SEu-_gLF-Q9xFnuS9cQiJEZvkV2-BT
 1. replicate the site locally (if making modifications or...)
 
 ## Building a site with a new Theme
+1. Every site should just be the theme repo
+2. When building according to a design, save each asset and link via the div tag, code over that tag
+```
+<div style="position: fixed;top: 0;left: 0;z-index: -1;width: 100%;height: 100%;background-color: red; display:none;">
+    <img style="position:absolute; top:0; left:0; width:100%;opacity: 0.4;" src="<?php echo get_theme_file_uri('assets/designs/single-attachment.png'); ?>" />
+</div>
 ```
 wp scaffold child-theme child-theme-slug --parent_theme=moon-boy --theme_name="Child Theme Name" --activate
 ```
