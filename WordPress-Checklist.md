@@ -14,9 +14,11 @@
 * [ ] No Search Results
 * [ ] 404
 * [ ] Archive
-* [ ] Category
+* [ ] Category (with posts) (/category/post-formats/)
 * [ ] Tags
 * [ ] Date Archive
-* [ ] Author Archive (/author/themedemos/)
+* [ ] Author Archive (with posts) (/author/themedemos/)
+* [ ] Author Archive (with no posts) (/author/chipbennett/)
 * [ ] Single Post
 * [ ] Single Page
+* [ ] Nested Page (/about-2/page-image-alignment/)
