@@ -15,7 +15,7 @@
 * [ ] 404
 * [ ] Archive
 * [ ] Category (with posts) (/category/post-formats/)
-* [ ] Tags
+* [ ] Tags (with posts) (/tag/post-formats/)
 * [ ] Date Archive
 * [ ] Author Archive (with posts) (/author/themedemos/)
 * [ ] Author Archive (with no posts) (/author/chipbennett/)
