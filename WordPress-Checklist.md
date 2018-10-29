@@ -21,4 +21,4 @@
 * [ ] Author Archive (with no posts) (/author/chipbennett/)
 * [ ] Single Post
 * [ ] Single Page
-* [ ] Nested Page (/about-2/page-image-alignment/)
+* [ ] Nested Page (/about/page-image-alignment/)
