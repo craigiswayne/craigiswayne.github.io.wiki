@@ -154,6 +154,7 @@ defaults write org.videolan.vlc SUAutomaticallyUpdate true;
 * [ ] Install Java (https://www.java.com/en/download/mac_download.jsp)
 * [ ] Install Java JDK (https://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * [ ] Install YUI Compressor (npm i -g yuicompressor)
+* [ ] Install YUI Compressor (npm i -g yarn)
 * [ ] Install Google Backup and Sync: ``brew cask install google-backup-and-sync``
 * [ ] Show Battery Percentage ``defaults write com.apple.menuextra.battery ShowPercent YES``
 * [ ] Restart UI: ``killall SystemUIServer``
